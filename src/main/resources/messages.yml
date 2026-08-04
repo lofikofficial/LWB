@@ -1,0 +1,14 @@
+# Настройка сообщений плагина. Поддерживает &, HEX (#FF0000) и MiniMessage (<red>)
+reload: "&6&l[LWB] &fКонфигурация и сообщения успешно перезагружены!"
+no-permission: "&6&l[LWB] &cУ вас нет прав на выполнение этой команды."
+usage-main: "&6&l[LWB] &fИспользование: &6/lwb reload &fИЛИ &6/lwb worldborder <set|reset> ..."
+usage-set: "&6&l[LWB] &fИспользование: &6/lwb worldborder set <размер_x> <размер_z> <мир/*>"
+usage-reset: "&6&l[LWB] &fИспользование: &6/lwb worldborder reset <мир/*>"
+world-not-found: "&6&l[LWB] &cМир с названием &6&l%world% &cне найден!"
+number-error: "&6&l[LWB] &cОшибка: размеры границы должны быть числами!"
+
+border-set-all: "&6&l[LWB] &fГраница мира установлена (&6&l%size_x%x%size_z%&f) для &6&lВСЕХ &fмиров!"
+border-set-one: "&6&l[LWB] &fГраница мира для &6&l%world% &fустановлена на &6&l%size_x%x%size_z%&f!"
+
+border-reset-all: "&6&l[LWB] &fГраницы во &6&lВСЕХ &fмирах сброшены до дефолтных!"
+border-reset-one: "&6&l[LWB] &fГраница мира &6&l%world% &fсброшена до дефолтной!"

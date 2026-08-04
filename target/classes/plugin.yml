@@ -1,0 +1,22 @@
+name: LofikWorldBorder
+version: 1.0
+main: com.lofik.worldborder.LofikWorldBorder
+api-version: '26.2'
+commands:
+  lwb:
+    description: Главная команда управления границей мира
+    permission: lofikworldborder.use
+    usage: /lwb <reload|worldborder>
+
+permissions:
+  lofikworldborder.use:
+    default: op
+  lofikworldborder.reload:
+    description: Право на перезагрузку плагина
+    default: op
+  lofikworldborder.set:
+    description: Право на изменение границы мира
+    default: op
+  lofikworldborder.reset:
+    description: Право на сброс границы мира
+    default: op
